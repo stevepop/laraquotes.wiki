@@ -221,6 +221,8 @@ Publication
 
 Your brand new shinning package cannot be used outside of your application unless you publish it. How to do that is beyond the scope of this writing however it is a trivial thing to do. All it requires is for you to push your package to your Github repository and register the package in Packagist. Once this is done, your package will be available to anyone who includes it in a composer.json file and runs `composer install` 
 
+Source code here: (https://github.com/stevepop/laraquotes)
+
 Now go build your own amazing packages!
 
 Learn more about package development from Laravel website 
